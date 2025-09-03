@@ -1,0 +1,148 @@
+{
+   "checksum": "58015e72fd9c6a684c69ec5fd33298e6",
+   "roots": {
+      "bookmark_bar": {
+         "children": [ {
+            "date_added": "0",
+            "date_last_used": "0",
+            "guid": "d4c621a1-a33c-4303-a560-f830b1b2e44c",
+            "id": "14",
+            "name": "Boldfit Head Caps for Men Unisex Mens Caps with Adjustable Strap in Summer for Men Caps Men for All Sports Cap for Girls caps Gym Caps for Men Women Cap Sports Caps for Men with Airholes - Black : Amazon.in: Clothing & Accessories",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://www.amazon.in/Boldfit-Unisex-Adjustable-Summer-Airholes/dp/B0BJ92CN22/ref=sr_1_1_sspa?crid=C57YTZK6JIBA&keywords=caps+men&qid=1685712061&sprefix=cap%2Caps%2C259&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1",
+            "visit_count": 0
+         }, {
+            "date_added": "0",
+            "date_last_used": "0",
+            "guid": "487fcb22-df2e-4702-b93f-856034528578",
+            "id": "15",
+            "name": "New Tab",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "chrome://newtab/",
+            "visit_count": 0
+         }, {
+            "date_added": "13387384109657571",
+            "date_last_used": "0",
+            "guid": "ce683ca2-0ab9-45b5-9fdb-e95a6026c73d",
+            "id": "10",
+            "name": "Amazon.co.uk - Online Shopping",
+            "show_icon": false,
+            "source": "oem_preload",
+            "type": "url",
+            "url": "http://www.amazon.com/gp/ubp/oneButton/config/redirectHome?tagbase=hpbk-ubpl&ref=aagateway-edgebook-hp",
+            "visit_count": 0
+         }, {
+            "date_added": "13387384109657401",
+            "date_last_used": "0",
+            "guid": "5d2b578e-153e-4ffa-a1a9-e823d774680c",
+            "id": "9",
+            "name": "Agoda",
+            "show_icon": false,
+            "source": "oem_preload",
+            "type": "url",
+            "url": "https://js.redirect.hp.com/jumpstation?bd=agoda&c=222&locale=*&pf=*&tp=edge&TYPE=3",
+            "visit_count": 0
+         }, {
+            "date_added": "13387384109657260",
+            "date_last_used": "0",
+            "guid": "46b808f2-5823-4b16-89bf-ac6f32b4997a",
+            "id": "8",
+            "name": "Express VPN",
+            "show_icon": false,
+            "source": "oem_preload",
+            "type": "url",
+            "url": "https://js.redirect.hp.com/jumpstation?bd=expressvpn&c=*&locale=en_us&pf=*&s=*&tp=edge",
+            "visit_count": 0
+         }, {
+            "date_added": "13387384109657121",
+            "date_last_used": "0",
+            "guid": "7cae9c23-07b5-454a-b00b-20d599f66b60",
+            "id": "7",
+            "name": "McAfee Security",
+            "show_icon": false,
+            "source": "oem_preload",
+            "type": "url",
+            "url": "https://www.mcafee.com/consumer/v/browserfav/hp.html",
+            "visit_count": 0
+         }, {
+            "date_added": "13387384109656723",
+            "date_last_used": "0",
+            "guid": "9662dd82-1203-4a61-9e80-1d57c5bbff03",
+            "id": "6",
+            "name": "LastPass password manager",
+            "show_icon": false,
+            "source": "oem_preload",
+            "type": "url",
+            "url": "https://js.redirect.hp.com/jumpstation?bd=lastpass&c=222&locale=*&pf=*&tp=edge&TYPE=3",
+            "visit_count": 0
+         } ],
+         "date_added": "13387384109460182",
+         "date_last_used": "0",
+         "date_modified": "13387384109657571",
+         "guid": "0bc5d13f-2cba-5d74-951f-3f233fe6c908",
+         "id": "1",
+         "name": "Favorites bar",
+         "source": "unknown",
+         "type": "folder"
+      },
+      "other": {
+         "children": [ {
+            "children": [ {
+               "date_added": "0",
+               "date_last_used": "0",
+               "guid": "078efd6d-8b4e-4f97-a6a2-02470f82d455",
+               "id": "12",
+               "name": "bflix changed to bflix.ph",
+               "show_icon": false,
+               "source": "sync",
+               "type": "url",
+               "url": "https://bflix.id/watch/qn535/1-3",
+               "visit_count": 0
+            } ],
+            "date_added": "13360322587543377",
+            "date_last_used": "0",
+            "date_modified": "13360322587543377",
+            "guid": "e8637296-b2d5-4020-bf92-c0d39ac49ef3",
+            "id": "11",
+            "name": "Other Bookmarks",
+            "source": "unknown",
+            "type": "folder"
+         }, {
+            "children": [  ],
+            "date_added": "13360322587543586",
+            "date_last_used": "0",
+            "date_modified": "13360322587543586",
+            "guid": "c6188e74-730d-458e-9a7f-9a3ff878b3eb",
+            "id": "13",
+            "name": "Synced Bookmarks",
+            "source": "unknown",
+            "type": "folder"
+         } ],
+         "date_added": "13387384109460185",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "82b081ec-3dd3-529c-8475-ab6c344590dd",
+         "id": "2",
+         "name": "Other favorites",
+         "source": "unknown",
+         "type": "folder"
+      },
+      "synced": {
+         "children": [  ],
+         "date_added": "13387384109460187",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "4cf2e351-0e85-532b-bb37-df045d8f8d0f",
+         "id": "3",
+         "name": "Mobile favorites",
+         "source": "unknown",
+         "type": "folder"
+      }
+   },
+   "sync_metadata": "CkEKHgiIgQISCHPPjs2VAQAAKg4QABgBIAAoBjAAOABAABIAKhhsNGRNSXJrOVRzb2JFZlFjaVlIVnZRPT1IA6AGDBKtAQgPEqgBChxVVEFPSzA4VUdzSlNLZDZYbGkyNUlPQXdGbXM9EiQ0ODdmY2IyMi1kZjJlLTQ3MDItYjkzZi04NTYwMzQ1Mjg1NzgYACAAKAAwrcvB7fcxOKXPwe33MUClz8Ht9zFKHHVNcmtXVG10aGNuaXVaa3pndU1DeUJWQjZLND1aHyIdvTVwTzZnUi8xVkJWbmFwQml4eEpDQmY4WUVZQT1lAAAAAMI+AmAFEqwBCA4SpwEKHGxubGFBa0ZwTEUveHhNSFdsOXlRREFkOWpQZz0SJGQ0YzYyMWExLWEzM2MtNDMwMy1hNTYwLWY4MzBiMWIyZTQ0YxgAIAAoADCuy8Ht9zE4ws/B7fcxQMLPwe33MUoca01sQkttaXBaT0xMcU9zLzJ4TStHZmV0WE5jPVoeIhx6ak5lSWc3OUh6cUU0MlRlQkdmbXkwVlllM2c9ZQAAAADCPgJgBRKOAQgBEokBChx5eEovNmZ2a2VjcjdrcDVFUXpCNHRXTHBkYkU9EiQwMDU4MDZmYS1jYWM3LTUzOTUtYmE5YS05NmFmNzk3MjBmNDQYACAAKAAwqcKSnd8wONPEkp3fMEDTxJKd3zBKHGFSQ1dMZ2hGOWI1SW5xS0lEdnVKL2p2UWtGYz1aAGUAAAAAwj4CYAASrAEIDBKnAQoceUc4UnRZUGNxalRKMW81MktYOWFOMENnMUZzPRIkMDc4ZWZkNmQtOGI0ZS00Zjk3LWE2YTItMDI0NzBmODJkNDU1GAAgACgAMLDLwe33MTj/z8Ht9zFA/8/B7fcxShxIUUlsdG5oaEUrVVRuRm1FaVUzWExjQm1ONFk9Wh4iHDFzZVEyTytMWmZjODczUWtlLyt0MnlSVE5rZz1lAAAAAMI+AmAFEqwBCAsSpwEKHC9yYkxWSitWcnBtbWVkNkxQKzVSMkFjMWdwZz0SJGU4NjM3Mjk2LWIyZDUtNDAyMC1iZjkyLWMwZDM5YWM0OWVmMxgAIAAoADCvy8Ht9zE44c/B7fcxQOHPwe33MUocM01kZFZrb3JtVTBZYThnWExBa0g5Y0pFS0g4PVoeIhxVQ3IvQ0hZYVhjd1pnclZQL01yV2hSVk9NZG89ZQAAAADCPgJgABKOAQgDEokBChxuamdEdTg4ZUNydlhwODZwRDdmSEdjcUZwODg9EiQxNTdkNDMzYi1kY2U3LTU3YTktYTkxZi05ZWExYjFiZTAwYjQYACAAKAAwr8KSnd8wOPDFkp3fMEDwxZKd3zBKHHl6TkIwMWNuNTRBN2NSVTB1VCsvUGdtVHRVbz1aAGUAAAAAwj4CYAASrQEIDRKoAQocWXExMHpucHpyanZXNEVocFJaRUFnQlFsbkVrPRIkYzYxODhlNzQtNzMwZC00NThlLTlhN2YtOWEzZmY4NzhiM2ViGAAgACgAMKzLwe33MTiEz8Ht9zFAhM/B7fcxShxwQjF3QUc1bDQzUlVzTzRPOXpDUGpHQXBiNEU9Wh8iHao0ZGZaakwvZU5iYmRuYzBwOVViM1JMNCtYVzg9ZQAAAADCPgJgABKOAQgCEokBChxZY1NUb252RVNQd3FDczRMMmNyVmh2NjhMOTg9EiRkNWJjNmExZC1mZmQwLTUwOWYtOTI0My0yZTQ4ZGE1YmFiZGQYACAAKAAwqsKSnd8wOILFkp3fMECCxZKd3zBKHG9QVmtod0JSYlY2NUtDV1IyK0lPTkhXb091OD1aAGUAAAAAwj4CYAAwADgA",
+   "version": 1
+}
